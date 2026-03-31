@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\build\CMakeFiles\main.dir\cmake_pch.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\App.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\pch.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\App.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\build\CMakeFiles\main.dir\Debug\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\build\CMakeFiles\main.dir\Release\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\build\CMakeFiles\main.dir\MinSizeRel\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\build\CMakeFiles\main.dir\RelWithDebInfo\cmake_pch.hxx">
+      <Filter>Precompile Header File</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Directories\Documents\TU Delft\Y2\MMA\Lab7&amp;8\proj\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{C1BA3A36-082B-3ED2-9F43-66FA5EB41178}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Precompile Header File">
+      <UniqueIdentifier>{A31E286F-7EEA-323E-9741-375C488A9821}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{92169AFC-1278-3ACC-962F-83D765C0C68D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
